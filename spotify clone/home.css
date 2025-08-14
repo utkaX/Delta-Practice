@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background-color: black;
+}
+
+.main {
+    display: flex;
+}
+
+.sidebar {
+    height: 100vh;
+    width: 400px;
+    background-color: black;
+    border-radius: 1rem;
+}
+
+.sidetop {
+    height: 80px;
+    width: 370px;
+    background-color: rgb(55, 54, 54);
+    border-radius: 1rem;
+    margin:1rem 1rem;
+}
+
+.option{
+    line-height: 2.5rem;
+    font-weight: 500;
+    font-size: large;
+    opacity: 0.7;
+
+
+}
+.option i{
+    margin-left: 0.75rem;
+    color: white;
+    
+}
+.option a {
+    text-decoration: none;
+    margin-left: 1rem;
+    color: white;
+}
+.option:hover{
+    opacity: 1;
+}
+
+.sidebottom{
+    height:100%;
+    width: 370px;
+    background-color: rgb(55, 54, 54);
+    border-radius: 1rem;
+    margin:1rem 1rem;
+    
+}
+img{
+    height: 1.5rem;
+    width: 1.5rem;
+    margin: 0.5rem 0.5rem;
+
+}
+
+.library{
+    color: white;
+    opacity: 0.7;
+    display: flex;
+}
+.library a{
+    padding-left:1rem;
+    font-size: large;
+    margin-top: 0.9rem;
+    text-decoration: none;
+    color: white;
+    
+}
+.library i {
+    position: relative;
+    left: 51%;
+    font-size: large;
+    margin-top: 1rem;
+}
+.library:hover{
+    opacity: 1;
+}
+.right {
+    background-color: brown;
+    flex: 1;
+}
+
+.music {
+    background-color: black;
+    position: fixed;
+    bottom: 0px;
+    width: 100%;
+    height: 4.5rem;
+}

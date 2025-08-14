@@ -1,0 +1,18 @@
+
+<%- include("includes/header.ejs");%>
+
+<body>
+    <h1>Welcome <%=animal.name %></h1>
+
+    <p>Followers: <%= animal.followers%></p>
+    <p>Following: <%= animal.following%></p>
+
+<hr>
+
+    <%for(let post of animal.posts){%>
+        <img src="<%= post.image %>" alt="image">
+        <p>Likes:<%=post.likes%> &nbsp &nbsp
+        Comments:<%=post.comments%></p>
+    <% } %>
+
+<%- include("includes/footer.ejs");%>

@@ -1,0 +1,33 @@
+.outer{
+    width: 700px;
+    height: 500px;
+    background-color: rgb(166, 180, 180);
+    display: inline-grid;
+    grid-template-rows: repeat(3,1fr) ;
+    /* grid-template-columns: 100px 100px 100px 100px; */
+    grid-template-columns: repeat(3,1fr);
+    row-gap: 10px;
+    column-gap: 10px;
+    
+    justify-items: center;
+    align-items: center;
+}
+
+.outer div{
+    height: 100px;
+    width: 100px;
+    background-color: brown;
+    color: white;
+}
+
+.one{
+    /* grid-column-start: 1;
+    grid-column-end: 4; */
+    /* grid-column: 1/4; */
+    /* grid-column: 1/span 3; */
+    justify-self: center; /* it will do center horizontally.*/
+    align-self: center;   /* it will do center vertically.*/
+}
+.two{
+    place-self: start;
+}

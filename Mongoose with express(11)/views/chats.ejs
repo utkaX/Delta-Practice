@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All chats</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>All Chats</h1>
+    <form action="/chat/new" method="get">
+        <button>add New chat</button>
+    </form><br>
+    <% for(let chat of chats){ %>
+        <div class="chats">
+            <p>From: <%=chat.from%>
+            </p>
+            <div class="msg">
+                <p>Message: <%=chat.msg%>
+                </p>
+            </div>
+            <p>To: <%=chat.to%>
+            </p>
+            <p>
+                created-time: <%= chat.created_at.toString().split(" ")[4]%></p>
+          <p>
+            created-date: <b><%= chat.created_at.toString().split(" ").slice(0,4).join(" -")%></b>
+            </p>
+            <div class="form">
+            <form action="/chat/<%= chat._id%>/edit" method="get">
+                <button>Edit chat</button>
+            </form>
+            <form method="post" action="/chat/<%= chat._id%>?_method=DELETE" >
+                <button>Delete chat</button>
+            </form>
+        </div>
+        </div>
+        <hr>
+        <%}%>
+</body>
+
+</html>

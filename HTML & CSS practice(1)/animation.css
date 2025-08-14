@@ -1,0 +1,42 @@
+.name{
+    font-size: 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+/* 
+    animation-name: nameAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; */
+
+    animation: nameAnimation 2s ease-in-out 0s infinite alternate
+}
+
+/* @keyframes nameAnimation {
+    from{
+        font-size: 100px;
+        color: blue;
+    }
+    to {
+        font-size: 200px;
+        color: brown;
+    }
+} */
+
+
+@keyframes nameAnimation {
+    0%{
+        font-size: 100px;
+        color: blue;
+    }
+    50%{
+        font-size: 200px;
+        color: brown;
+    }
+
+    100%{
+        font-size: 400px;
+        color: deeppink;
+    }
+}

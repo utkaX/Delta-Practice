@@ -1,0 +1,22 @@
+h1{
+    background-color:cadetblue;
+    color: burlywood;
+}
+
+
+.chats{
+    background-color: aquamarine;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.msg{
+    background-color:  burlywood;
+}
+.form{
+    display: flex;
+}
+
+.form form{
+    margin-left: 20px;
+}

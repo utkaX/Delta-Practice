@@ -1,0 +1,57 @@
+h1{
+    text-align: center;
+}
+#box{
+    height: 500px;
+    width: 1000px;
+    border: 2px solid black;
+    margin: 10px auto;
+    display: flex;
+     /* flex-direction: column-reverse;  */
+     /* justify-content: flex-start;   */
+                                    /* flex direction is column-reverse so column will start from the 
+                                    bottom and justify-content: is flex-start means all content will 
+                                    be the starting from the bottom of the column. */
+
+                                    /* if justify-content:  is flex-end then all the content will be at the
+                                    end of the column  */
+    flex-direction: row;
+    /* justify-content: space-around; */
+    /* flex-wrap: wrap; */
+    align-items: baseline; /* it will take all the letters of the content in one line */
+
+
+}
+
+#box div{
+    height: 100px;
+    width: 100px;
+    min-width: none;
+    max-width: none;
+}
+#org{
+    flex-shrink: 1;  /* if conatiner overflow then this will descrease the size of the container '
+                    according to flex-direction */
+    flex-grow: 1; /* if size remain in the container then particular will grow */
+    flex-basis: 200px; /*if size remain in the container then this container's size will be 200px */
+    /* flex:     2         2            100px; */
+        /* flex-grow / flex-shrink: / flex-basis  */
+}
+#red{
+    align-self: flex-end;
+}
+
+.index div{
+height: 100px;
+width: 100px;
+border: 2px solid black;
+}
+
+.orange{
+    position: relative; /*if position is static or default then z-index will not work*/
+    z-index: 2;
+}
+.blue{
+    position: relative;
+    bottom: 20px;
+}

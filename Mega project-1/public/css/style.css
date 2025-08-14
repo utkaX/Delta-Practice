@@ -1,0 +1,103 @@
+body{
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+.container{
+    flex: 1;
+}
+
+
+/* for navbar */
+.navbar{
+    height :5rem;
+    background-color: white;
+    font-size: 1.1rem;
+    font-weight: 500 !important;   
+    /* !important for override the boostrap styling */ 
+}
+
+.navbar-brand i{
+    font-size: 2rem;
+    color: red;
+}
+
+
+/* for footer */
+.footer{
+    height: 7rem;
+    background-color: antiquewhite;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;  
+    text-align: center; 
+}
+
+.f-link-socials,.f-link-condition,.f-link-brand {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+}
+
+.f-link-socials i{
+font-size: 1.4rem;  
+margin: 0.5rem; 
+
+}
+
+.f-link-condition a{
+    text-decoration: none;
+    color: black;
+}
+
+.f-link-condition a:hover{
+    text-decoration: underline;
+}
+
+
+/* for cards */
+.card{
+    border: none !important;
+    width: 25rem !important;
+    margin-top: 2rem !important;
+    margin-left: 1rem !important;
+}
+.card-img-top{
+    width: 100% !important;
+    height: 25rem;
+    border-radius: 1.5rem !important;
+}
+.card-body{
+    padding: 0  !important;
+}
+
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+
+
+/* for adding new listing */
+.f-btn-add{
+    background-color: red !important;
+    border: none !important;
+}
+
+
+/* show listing */
+.f-edit-delete{
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.show-delete{
+    background-color: black !important;
+    margin-left: 1rem;
+}
